@@ -5,7 +5,7 @@ const VALID_USER = 'abilityativacao';
 const VALID_PASS = 'ability';
 const AUTH_COOKIE = 'backlog_auth';
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
   // Rotas públicas
